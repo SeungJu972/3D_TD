@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da221dc23bb11de4580f2bb7f07c71dd, type: 3}
+  m_Name: GameAssets
+  m_EditorClassIdentifier: Assembly-CSharp::LowPolyTD.Game.TDAssets
+  cannonTower: {fileID: 8882322372772568330, guid: 4a0beae66470b8947ba1988a4a32b87a, type: 3}
+  laserTower: {fileID: 6574580348651752379, guid: 97ccea194fbc8a247bcab5b6e23eb717, type: 3}
+  slowTower: {fileID: 4108912001177409877, guid: f9cdf9766822c574d85b8cc73d3ab94b, type: 3}
+  buffTower: {fileID: 980104458968223632, guid: ae8c5e3ead5290c49b8328c17d019112, type: 3}
+  antiAirTower: {fileID: 5523710668408465518, guid: bb03eecf2e2063f4c83c19a2194e72c6, type: 3}
+  slime: {fileID: 7458402578713878791, guid: 37b987e83fa8a554698508d89de7f2db, type: 3}
+  bat: {fileID: 5590184900693495478, guid: 000fb2e3fd1c7d74c9bcfab23eec27b3, type: 3}
+  golem: {fileID: 7480969038742340626, guid: 6ec5a7394c94378408366c1828aafb57, type: 3}
+  shieldBearer: {fileID: 8568914556865155457, guid: d475ab97f5160ec449f29dad52fadecc, type: 3}
+  tileGround: {fileID: 5112493927161304511, guid: 11c3d79b88db7ea4a93ee8ae343b3aa5, type: 3}
+  tileHigh: {fileID: 5589911857677709632, guid: 2825c27919f5d4c4cacd4fb6dffd4a63, type: 3}
+  tilePath: {fileID: 7296494496487900745, guid: 6f07f1e63de24334f86abce0c2bc06e7, type: 3}
+  propRock: {fileID: 861535800751746036, guid: 23d9ef38f9334d246a948d12ec409d3d, type: 3}
+  propTree: {fileID: 5477724657936108209, guid: 16b2814397f4e5b4597f5bb306fd2fa0, type: 3}
+  stoneMat: {fileID: 2100000, guid: e0ec18e1ff0458448b086b551c289f63, type: 2}
+  stoneDarkMat: {fileID: 2100000, guid: 44fb6ebbce9e01e46b81df4c5f38edef, type: 2}
+  goldMat: {fileID: 2100000, guid: f23e23ae058c3f34d8f61d1132b427f1, type: 2}
+  bannerMat: {fileID: 2100000, guid: b367c472e22466745a673f0bcfb04d05, type: 2}
+  crystalMat: {fileID: 2100000, guid: 18b9b8a4211dc3f46a477dc83c4d402a, type: 2}
+  iceMat: {fileID: 2100000, guid: cf15cfe9eb3213444a25c1d8084260a1, type: 2}
+  okMat: {fileID: 2100000, guid: e5b73116f8c66c9409405e9f099e2153, type: 2}
+  badMat: {fileID: 2100000, guid: 88142bbf2d6ff1748bcbe4ed48a257be, type: 2}
+  whiteMat: {fileID: 2100000, guid: 9d744ae3421306e49840170788edf280, type: 2}

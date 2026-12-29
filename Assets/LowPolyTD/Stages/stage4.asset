@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9c58ee33e1f2b34f98a18df77efd9f0, type: 3}
+  m_Name: stage4
+  m_EditorClassIdentifier: Assembly-CSharp::LowPolyTD.Game.StageData
+  stageId: stage4
+  displayName: "4. \uD558\uB298 \uC131\uCC44"
+  description: "\uAD6C\uBD88\uAD6C\uBD88\uD55C \uAE34 \uAE38\uACFC \uB300\uADDC\uBAA8 \uBC15\uC950 \uB5BC. \uC9C0\uAE08\uAE4C\uC9C0 \uBC30\uC6B4 \uBAA8\uB4E0 \uC870\uD569\uC774 \uD544\uC694\uD574\uC694."
+  width: 12
+  height: 8
+  path:
+  - {x: 0, y: 1}
+  - {x: 10, y: 1}
+  - {x: 10, y: 4}
+  - {x: 1, y: 4}
+  - {x: 1, y: 7}
+  - {x: 11, y: 7}
+  highCells:
+  - {x: 3, y: 2}
+  - {x: 7, y: 3}
+  - {x: 5, y: 5}
+  - {x: 8, y: 6}
+  - {x: 11, y: 3}
+  - {x: 0, y: 5}
+  trees:
+  - {x: 11, y: 0}
+  - {x: 0, y: 0}
+  - {x: 4, y: 6}
+  rocks:
+  - {x: 6, y: 6}
+  - {x: 2, y: 2}
+  skyColor: {r: 0.86, g: 0.74, b: 0.68, a: 1}
+  startGold: 400
+  startLives: 20
+  hpGrowth: 1.12
+  waves:
+  - slime:8
+  - slime:12
+  - slime:8, bat:6
+  - slime:10, golem:2
+  - shield:6, slime:8
+  - bat:10, slime:8
+  - golem:4, shield:6
+  - slime:10, bat:10, golem:3
+  - shield:10, bat:12
+  - golem:6, shield:8, bat:14, slime:16
