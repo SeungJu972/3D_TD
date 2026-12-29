@@ -3,19 +3,6 @@
 탑뷰를 살짝 기울인(60°) 시점의 3D 타워 디펜스입니다.
 화면은 **시작 화면 → 스테이지 선택 → 인게임** 세 개의 씬으로 나뉘어 있고, 스테이지마다 기록과 중간 저장이 따로 관리됩니다.
 
-## 실행 방법
-1. 압축을 풉니다. (경로에 한글이 없는 곳을 권장합니다. 예: `C:\Unity\FloatingBastionTD`)
-2. Unity Hub → **Add** (또는 Open) → 이 폴더(`FloatingBastionTD`)를 선택합니다.
-3. 에디터 버전을 고르라는 창이 뜨면, 설치된 **Unity 2021.3 이상** 아무 버전(Unity 6 포함)을 고르세요.
-4. 첫 실행 때 1~2분 동안 자동 설정이 진행됩니다.
-   - 로우폴리 모델 14종의 메쉬, 머티리얼, 프리팹 생성 (`Assets/LowPolyTD/Prefabs`)
-   - 스테이지 데이터 4개 생성 (`Assets/LowPolyTD/Stages`)
-   - UI 프리팹 3개 생성: `TitleUI`, `StageSelectUI`, `GameHUD` (`Assets/LowPolyTD/UI`)
-   - 씬 3개 생성 후 Build Settings 등록: `Title`, `StageSelect`, `Game` (`Assets/Scenes`)
-   - `Title` 씬 열기
-5. **▶ Play**를 누르면 시작 화면부터 실행됩니다. 메뉴 `Tools > Low Poly TD > Play From Title`도 같은 동작입니다.
-   - 씬이 자동으로 안 만들어졌다면 `Tools > Low Poly TD > Build Scenes`를 누르세요.
-
 ## 화면 구성
 | 씬 | 스크립트 | UI 프리팹 | 내용 |
 | --- | --- | --- | --- |
